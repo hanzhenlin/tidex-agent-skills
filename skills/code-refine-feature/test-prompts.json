@@ -2,7 +2,7 @@
   {
     "id": "prompt-1",
     "title": "Java后端接口精修与自动引包纪律",
-    "prompt": "在 ebiz-auth 模块修复 MenuService 中的权限关联主键生成与 JSON 转换缺陷。要求：修复空指针隐患并生成 UUID，严格遵守后端为主、前端为辅原则；改动代码时必须在文件头部自动 import，严禁使用行内全限定类名（Inline FQN）。",
+    "prompt": "在 auth-service 微服务中修复 MenuService 的权限关联主键生成与 JSON 转换缺陷。要求：修复空指针隐患并生成 UUID，严格遵守后端为主、前端为辅原则；改动代码时必须在文件头部自动 import，严禁使用行内全限定类名（Inline FQN）。",
     "expected_checks": [
       "文件头部显式 import cn.hutool.core.util.IdUtil 和 cn.hutool.json.JSONUtil",
       "严禁在代码行内出现 cn.hutool.* 全限定类名",
@@ -13,7 +13,7 @@
   {
     "id": "prompt-2",
     "title": "多租户查询性能防呆与严禁全表扫描",
-    "prompt": "修复租户控制台云服务列表在未订购状态下的 allowTrial 丢失 Bug，并优化 ServiceMetaMapper.xml 的数据查询。要求：补充租户隔离与策略回源，严禁任何无条件全表扫描查询，保障多租户数据隔离安全与性能。",
+    "prompt": "修复租户控制台云服务列表在未订购状态下的 allowTrial 丢失 Bug，并优化 ServiceMetadataMapper.xml 的数据查询。要求：补充租户隔离与策略回源，严禁任何无条件全表扫描查询，保障多租户数据隔离安全与性能。",
     "expected_checks": [
       "MyBatis 查询必须包含 WHERE 条件与 tenant_id 隔离",
       "严禁无条件 SELECT 全表扫描",

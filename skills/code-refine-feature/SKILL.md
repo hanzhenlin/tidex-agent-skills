@@ -117,7 +117,7 @@ description: |
 | 失败模式 | 触发场景 | Fallback 恢复路径 |
 | :--- | :--- | :--- |
 | **本地编译失败** | 修改代码后 `mvn compile` 或语法检查报错 | 1. 提取首个编译报错位置与堆栈；<br>2. 优先排查是否缺失 import 顶部引包、类型不匹配或方法签名遗漏；<br>3. 原地修复，若连续 2 轮仍无法编译通过，使用 `git checkout -- <file>` 单文件回退，保留原状态并向用户详细报告阻断点。 |
-| **多租户越权/全表扫描隐患** | 查询缺少 `tenant_id` 或缺少过滤条件 | 立即中断执行；在 Controller/Service 中补齐当前租户上下文（如 `IamContext.getTenantId()`），并在 SQL Mapper 中追加 `AND tenant_id = #{tenantId}` 与明确分页。 |
+| **多租户越权/全表扫描隐患** | 查询缺少 `tenant_id` 或缺少过滤条件 | 立即中断执行；在 Controller/Service 中补齐当前租户上下文（如 `TenantContextHolder.getTenantId() / SecurityUtils.getTenantId()`），并在 SQL Mapper 中追加 `AND tenant_id = #{tenantId}` 与明确分页。 |
 | **重构删除清单蔓延** | 旧接口在跨数十个未知模块中均有隐式调用 | 立即暂停代码修改；输出受影响的调用依赖树，向用户告警风险，建议将单次任务拆分为两阶段，等待用户拍板决定是全量推进还是缩减范围。 |
 | **文码冲突证据链完全对立** | 文档与代码均有合理依据且相互矛盾 | 严禁自行猜测；使用三步法列出方案 A（按代码）与方案 B（按文档）的利弊与迁移成本，暂停等待用户裁决。 |
 
