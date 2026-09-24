@@ -283,7 +283,7 @@ do_install() {
     echo -e "${BOLD}支持随时在任何已识别的 Agent 中调用以下技能:${RESET}"
     echo -e "  • ${BOLD}code-repo-steward${RESET}   - 代码仓库管家（体检/立规/脱水瘦身/任务管理）"
     echo -e "  • ${BOLD}code-start-feature${RESET}  - 新功能从0到1启动开发（轻量规划/5点一线雷达扫）"
-    echo -e "  • ${BOLD}code-refine-feature${RESET} - 已有功能精修与修补（快修直达/契约门禁/前后端对齐）"
+    echo -e "  • ${BOLD}code-refine-feature${RESET} - 已有功能精修（快修原地改 / 重构先写删除清单）"
     echo -e "  • ${BOLD}image-studio${RESET}        - AI 图像创作工作站（统一路由与原生多模型驱动）"
     echo -e "  • ${BOLD}skills-doctor${RESET}       - 全系统技能宿主环境体检管家"
 

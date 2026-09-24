@@ -13,3 +13,8 @@
 *.tmp
 *.log
 .cache/
+
+# Python cache & media test files
+__pycache__/
+*.pyc
+skills/*/*.jpg
