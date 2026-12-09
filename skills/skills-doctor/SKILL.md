@@ -1,6 +1,6 @@
 ---
 name: skills-doctor
-description: "全系统 AI Agent 技能体检与生态治理管家。专用于扫描排查本机所有 Agent 宿主环境（~/.agents, ~/.claude, ~/.codex, ~/.zcode, ~/.workbuddy 等）的技能健康状态。核心能力：(1) 扫描并清理失效死链 (broken symlinks) 与历史备份垃圾 (.bak*)；(2) 深度透视多端同名冲突与跨版本偏差；(3) 自动化契约体检与补齐 agents/interface.yaml；(4) 技能 SKILL.md 文档脱水与瘦身评估；(5) 提供安全可回滚的一键治理方案。当用户提到「技能体检」「整理技能」「清理skill」「skill冲突」「skills-doctor」「修复skill」「治理skill」「清理死链」时使用。"
+description: "全系统 AI Agent 技能体检与生态治理管家。专用于扫描排查本机所有 Agent 宿主环境（~/.agents, ~/.claude, ~/.codex, ~/.zcode, ~/.workbuddy, ~/.gemini 等）的技能健康状态。核心能力：(1) 扫描并清理失效死链 (broken symlinks) 与历史备份垃圾 (.bak*)；(2) 深度透视多端同名冲突与跨版本偏差；(3) 自动化契约体检与补齐 agents/interface.yaml；(4) 技能 SKILL.md 文档脱水与瘦身评估；(5) 提供安全可回滚的一键治理方案。当用户提到「技能体检」「整理技能」「清理skill」「skill冲突」「skills-doctor」「修复skill」「治理skill」「清理死链」时使用。"
 ---
 
 # 🩺 Skills Doctor (全系统 AI Agent 技能体检与生态治理管家)

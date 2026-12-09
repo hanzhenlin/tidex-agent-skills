@@ -169,7 +169,13 @@ detect_agent_paths() {
         detected+=("${workbuddy_path}")
     fi
 
-    # 6. 当前项目工作区（如果当前目录不是仓库本身，且包含工程特征）
+    # 6. Google Antigravity 专属全局路径
+    local antigravity_path="${HOME}/.gemini/config/skills"
+    if [ -d "${HOME}/.gemini" ] || [ -d "${antigravity_path}" ]; then
+        detected+=("${antigravity_path}")
+    fi
+
+    # 7. 当前项目工作区（如果当前目录不是仓库本身，且包含工程特征）
     local current_pwd="$(pwd)"
     if [ "${current_pwd}" != "${SCRIPT_DIR}" ] && [ "${current_pwd}" != "${HOME}" ]; then
         if [ -d "${current_pwd}/.git" ] || [ -d "${current_pwd}/.svn" ] || [ -f "${current_pwd}/pom.xml" ] || [ -f "${current_pwd}/package.json" ]; then

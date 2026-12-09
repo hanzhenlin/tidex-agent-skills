@@ -25,6 +25,7 @@ HOST_PATHS=(
     "${HOME}/.codex/skills"
     "${HOME}/.zcode/skills"
     "${HOME}/.workbuddy/skills"
+    "${HOME}/.gemini/config/skills"
 )
 
 BROKEN_LINKS=()
